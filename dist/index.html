@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Creovate - La meilleure plateforme de création et d’innovation.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Creovate</title>
+</head>
+
+<body class="bg-[#1E1E2F] rtl:text-right ltr:text-left">
+
+
+    <div class="flex flex-col items-center min-h-screen gap-8 scroll-smooth">
+
+        <!-- Header -->
+        <header class="fixed flex justify-between items-center top-0 left-0 z-50 w-full h-16 bg-[#1E1E2F] shadow-[0_5px_13px_rgba(0,0,0,0.5)] px-6 py-3">
+            <div class="flex items-center gap-2">
+                <img src="" alt="">
+                <h1 class="text-[#7B61FF] font-bold text-2xl">Creovate</h1>
+            </div>
+            <button id="navbtn" onclick="showbar()" class="absolute w-8 h-8 bg-center bg-cover rtl:left-6 ltr:right-6 md:hidden" style="background-image:url('menu.png')">
+        </button>
+
+            <div id="bar" class="hidden fixed top-0 rtl:left-0 ltr:right-0 h-full bg-gradient-to-b from-[#1E1E2F] to-[#2E2E4F] w-3/5 py-4 shadow-lg md:static md:flex  md:w-auto md:shadow-none md:bg-none">
+
+                <button class="absolute w-8 h-8 bg-center bg-cover rtl:left-6 ltr:right-6 bg-[url('close.png')] md:hidden" id="closebtn" onclick="hidebar()"></button>
+                <div class="flex flex-col mt-10 ml-4 space-y-4 font-bold text-gray-400 md:flex md:flex-row md:space-y-0 md:space-x-8 rtl:space-x-reverse rtl:md:mr-24 ltr:md:ml-24 md:mt-0">
+                    <a href="#services" onclick="scrollToSection(event, 'services')" class="hover:text-white " id="servicelang">Services</a>
+                    <a href="#whyus" onclick="scrollToSection(event, 'whyus')" class="hover:text-white " id="whyuslang">Why Us</a>
+                    <a href="#work" onclick="scrollToSection(event, 'work')" class="hover:text-white " id="worklang">Work</a>
+                    <a onclick="scrollToSection(event, 'prices')" class="hover:text-white " id="pricelang">Prices</a>
+                    <a href="#contact" onclick="scrollToSection(event, 'contact')" class="hover:text-white " id="contactlang">Contact</a>
+
+                    <select id="langSwitcher" class="p-2 border rounded-lg md:h-10 ">
+                   
+                        <option value="en">English</option>
+                    <option value="ar">العربية</option>
+                 
+                
+                  </select>
+                </div>
+            </div>
+
+        </header>
+
+        <!-- Hero Section -->
+        <section class="flex flex-col items-center justify-between max-w-6xl gap-8 px-4 mx-auto mt-28 md:flex-row ">
+
+            <!-- النص -->
+            <div class="flex-1 text-center md:text-left ">
+                <h1 class="text-3xl font-bold text-white md:text-5xl" id="titlemain">
+                    <span class="text-[#7B61FF]" id="titlemainSpan">We manage your digital presence</span>
+                    <span id="titlemainRest"> so you create impact, not effort.</span>
+                </h1>
+
+                <p class="mt-8 text-gray-200 ">
+                    <span class="text-[#FFC857] font-bold " id="prgrphmainn">Creovate</span> <span id="prgrphmain"> Agency helps you transform your content into a successful brand on every platform.</span>
+                </p>
+                <div class="flex flex-col gap-2 mt-4 font-bold md:flex-row md:gap-4 ">
+                    <button onclick="scrollToSection(event, 'contact')" class="px-6 py-2 bg-[#7B61FF] text-[#1E1E2F] rounded-full hover:bg-[#6a50e6] transition duration-300 transform hover:scale-105 " id="startnow">
+          Start Now
+        </button>
+                    <button onclick="scrollToSection(event, 'services')" class="px-6 py-2 border-2 border-[#7B61FF] text-[#7B61FF] rounded-full hover:bg-[#7B61FF] hover:text-[#1E1E2F] transition duration-300 transform hover:scale-105 " id="oursevice">
+          Our Services
+        </button>
+                </div>
+            </div>
+
+            <!-- الصورة / الفيديو -->
+            <div class="max-w-screen-md p-4 mx-auto">
+                <img src="photo_5814500350386883741_y.jpg" alt="Hero Image" class="w-full h-80 object-cover object-center rounded-lg shadow-[5px_5px_13px_rgb(123_97_255_/_0.7)]">
+            </div>
+        </section>
+
+
+        <!-- Our Services Section -->
+        <div id="services" class="flex flex-col items-center justify-center w-full mx-3 mt-20 text-center">
+            <h1 class="text-3xl font-bold text-white "> <span id="titleoferm">What We</span> <span class="text-[#7B61FF] " id="titleofers">Offer</span></h1>
+            <p class="mt-4 text-2xl text-gray-300" id="pargraphofer">Creovate is a digital marketing agency specialized in building impactful social media presence, from content management to smart campaigns.</p>
+            <!--Cards-->
+            <div class="grid grid-cols-1 gap-6 p-4 mt-10 md:grid-cols-1 lg:grid-cols-2">
+                <!--card1-->
+                <div class="text-start rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8 hover:shadow-[5px_5px_13px_rgba(255,200,87,0.4)] hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="flex items-center gap-2 ">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 text-[#FFC857]">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M2.25 12h19.5M12 2.25c2.52 2.343 4.5 5.973 4.5 9.75s-1.98 7.407-4.5 9.75c-2.52-2.343-4.5-5.973-4.5-9.75S9.48 4.593 12 2.25z" />
+                </svg>
+                    </div>
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titlesocial">Social Media Account Management (Instagram / TikTok / YouTube)</h1>
+                    <p class="text-[#B0B0C3] mt-4" id="pargraphsocial">We manage your accounts professionally from content planning and posting to engaging with your audience in your brand's voice.</p>
+                </div>
+                <!--Card2-->
+                <div class="text-start rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8 hover:shadow-[5px_5px_13px_rgba(255,200,87,0.4)] hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 text-[#FFC857]">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-1.5a2.25 2.25 0 113.182 3.182l-9.768 9.768a4.5 4.5 0 01-1.414.94l-4.036 1.345 1.345-4.036a4.5 4.5 0 01.94-1.414l9.768-9.768z" />
+                        </svg>
+                    </div>
+
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0] " id="titleengaging">Engaging Content Creation (Design, Copywriting, Editing)</h1>
+                    <p class="text-[#B0B0C3] mt-4" id="pargraphengaging">We craft professional visual and written content that reflects your brand identity from creative designs to persuasive copywriting and video editing ensuring your audience stays captivated and engaged.</p>
+                </div>
+                <!--cARD3-->
+                <div class="text-start rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8 hover:shadow-[5px_5px_13px_rgba(255,200,87,0.4)] hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-[#FFC857]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3.75 7.5h16.5M3.75 7.5v10.5a2.25 2.25 0 002.25 2.25h12a2.25 2.25 0 002.25-2.25V7.5M3.75 7.5L6 4.5m12 3L18 4.5M9.75 11.25h4.5M12 11.25v3.75" />
+                    </svg>
+                    </div>
+
+
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titlestrategic">Strategic Content Scheduling & Posting</h1>
+                    <p class="text-[#B0B0C3] mt-4" id="pargraphstrategic">We plan and schedule your content at optimal times to maximize reach and engagement,ensuring consistent brand visibility across all platforms.</p>
+                </div>
+                <!--CARD4-->
+                <div class="text-start rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8 hover:shadow-[5px_5px_13px_rgba(255,200,87,0.4)] hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-[#FFC857]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M9 17V9M15 17V5" />
+                        </svg>
+                    </div>
+
+
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titleanly">Analytics & Performance Reports </h1>
+                    <p class="text-[#B0B0C3] mt-4" id="pargraphanly">We provide detailed insights and performance reports to help you track growth, understand your audience, and refine your content strategies for better results..</p>
+                </div>
+                <!--cARD5-->
+                <div class="text-start rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8 hover:shadow-[5px_5px_13px_rgba(255,200,87,0.4)] hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-[#FFC857]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8" />
+                        </svg>
+                    </div>
+
+
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titleboost">Growth Campaigns (Boosting) </h1>
+                    <p class="text-[#B0B0C3] mt-4" id="pargraphboost">We design and manage targeted boosting campaigns to increase your brand visibility, attract new audiences, and drive engagement with measurable results.</p>
+                </div>
+                <!--Card6-->
+                <div class="text-start rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8 hover:shadow-[5px_5px_13px_rgba(255,200,87,0.4)] hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-[#FFC857]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l3.249 3.249c.273.273.573.525.896.747A8.963 8.963 0 0012 18.75c4.97 0 9-3.582 9-8s-4.03-8-9-8-9 3.582-9 8v.75z" />
+                        </svg>
+                    </div>
+
+
+
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titlevip">VIP Engagement & Replies Service </h1>
+                    <p class="text-[#B0B0C3] mt-4" id="paragraphvip">We handle direct interactions with your audience through timely, professional replies and personalized engagement to build loyalty and trust.</p>
+                </div>
+            </div>
+        </div>
+        <!--Why US-->
+        <div id="whyus" class="flex flex-col items-center justify-center w-full mx-3 mt-20 text-center">
+            <h1 class="text-3xl font-bold text-white "><span id="whychose">Why Choose</span> <span class="text-[#7B61FF] " id="creo"> Creovate</span>
+            </h1>
+            <p class="mt-4 text-2xl text-gray-300" id="pargraphwhyus">Why Do Content Creators Trust Us?</p>
+            <!--Crads-->
+            <div class="grid grid-cols-1 gap-6 p-4 mt-10 md:grid-cols-2 lg:grid-cols-4">
+                <!--Card1-->
+                <div class="text-center flex flex-col items-center rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-[#FFC857]" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 18h6m-3 0v2.25M12 3a6.75 6.75 0 00-6.75 6.75c0 2.547 1.31 4.716 3.279 6.014.621.414.971 1.11.971 1.845v.141c0 .621.504 1.125 1.125 1.125h2.75c.621 0 1.125-.504 1.125-1.125v-.141c0-.735.35-1.431.971-1.845A6.75 6.75 0 0018.75 9.75 6.75 6.75 0 0012 3z" />
+                        </svg>
+                    </div>
+
+
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titlecrtv">Creative & Visionary Team </h1>
+                    <p class="text-[#B0B0C3] mt-4" id="pargaraphcrtv">Our team blends creativity with strategic thinking, ensuring your content not only looks stunning but also drives engagement. We craft ideas that resonate with your audience and elevate your brand's identity</p>
+                </div>
+                <!--Card2-->
+                <div class="text-center flex flex-col items-center rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-[#FFC857]" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12h.01M21 12c0-4.97-4.03-9-9-9S3 7.03 3 12s4.03 9 9 9 9-4.03 9-9zm-6 0h.01" />
+                        </svg>
+                    </div>
+
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titlefast">Fast Response & Execution</h1>
+
+                    <p class="text-[#B0B0C3] mt-4" id="pargarphfast">We prioritize quick communication and efficient execution. Our team ensures that your requests are handled promptly, delivering high-quality results without unnecessary delays.</p>
+                </div>
+                <!--Card3-->
+                <div class="text-center flex flex-col items-center rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-[#FFC857]" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.25c5.385 0 9.75 4.365 9.75 9.75S17.385 21.75 12 21.75 2.25 17.385 2.25 12 6.615 2.25 12 2.25zM12 7.5v4.5l3 1.5" />
+                        </svg>
+                    </div>
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titleAi">AI-Powered Smart Marketing</h1>
+
+                    <p class="text-[#B0B0C3] mt-4" id="paragraphAi">We leverage AI-driven strategies to optimize your marketing efforts, ensuring targeted campaigns that resonate with your audience and deliver measurable results efficiently.</p>
+                </div>
+                <!--Card4-->
+                <div class="text-center flex flex-col items-center rounded-md bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] p-8">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-[#FFC857]" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 17.25l4.5 2.25-1.2-5.25 4.2-3.75-5.4-.45L12 5.25l-2.1 4.8-5.4.45 4.2 3.75-1.2 5.25L12 17.25z" />
+                        </svg>
+                    </div>
+                    <h1 class="mt-2 ml-0 font-bold text-[#E0E0E0]" id="titleInfl">Proven Influence & Industry Expertise</h1>
+
+                    <p class="text-[#B0B0C3] mt-4" id="paragraphInfl">With years of experience in content creation and brand building, we possess the know-how to position you as an authority in your niche and amplify your digital influence..</p>
+                </div>
+            </div>
+        </div>
+        <!--Our work-->
+        <div id="work" class="flex flex-col items-center justify-center w-[95%]  mx-3 mt-20 text-center bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F]">
+            <h1 class="text-3xl font-bold text-white "><span id="titlework">Our </span><span class="text-[#7B61FF]  " id="titleworkk"> Work</span></h1>
+            <p class="mt-4 text-2xl text-gray-300" id="pargraphwork">Showcasing some of our creative projects and impactful campaigns.</p>
+        </div>
+        <!--prices-->
+        <div id="prices" class="flex flex-col items-center justify-center w-full mx-3 mt-20 text-center ">
+            <h1 class="text-3xl font-bold text-white " id="titleprice">Prices</h1>
+            <div class="grid grid-cols-1 gap-6 p-4 mt-10 md:grid-cols-1 lg:grid-cols-2">
+                <!-- Beginner Package -->
+                <div class="bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] rounded-lg p-6 text-center hover:scale-105 transition">
+                    <h2 class="text-[#7B61FF] font-bold text-2xl" id="beg">Beginner</h2>
+                    <p class="mt-2 text-gray-300" id="prefect">Perfect for starting creators</p>
+                    <ul class="mt-4 text-[#B0B0C3] space-y-2">
+                        <li id="begpost">3 Posts/Week</li>
+                        <li id="begstory">3 Stories/Week</li>
+                        <li id="begrepport">Monthly Reports</li>
+                        <li id="begsupp">Basic Support</li>
+                    </ul>
+                    <div class="mt-4 space-y-2">
+                        <p class="font-bold text-white">
+                            <span id="begdaytext">15 Days:</span>
+                            <span class="text-[#FFC857]">$29.99</span>
+                        </p>
+
+                        <p class="font-bold text-white">
+                            <span id="begmonthtext">Monthly:</span>
+                            <span class="text-[#FFC857]">$149.99</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+
+
+                <!-- Influencer Package -->
+                <div class="bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] rounded-lg p-6 text-center hover:scale-105 transition">
+                    <h2 class="text-[#7B61FF] font-bold text-2xl" id="inflc">Influencer</h2>
+                    <p class="mt-2 text-gray-300" id="pro">For pro content creators</p>
+                    <ul class="mt-4 text-[#B0B0C3] space-y-2">
+                        <li id="inflcpost">7+ Posts/Week</li>
+                        <li id="inflcstory">Daily Stories</li>
+                        <li id="inflcrepport">Weekly Reports</li>
+                        <li id="inflcsupp">VIP Support</li>
+
+                    </ul>
+                    <div class="mt-4 space-y-2">
+                        <p class="font-bold text-white">
+                            <span id="daytext">15 Days:</span>
+                            <span class="text-[#FFC857]">$69.99</span>
+                        </p>
+
+                        <p class="font-bold text-white">
+                            <span id="monthtext">Monthly:</span>
+                            <span class="text-[#FFC857]">$249.99</span>
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!--Start your progect-->
+        <div class="flex flex-col items-center justify-center w-full mx-3 mt-20 text-center" id="contact">
+            <h1 class="text-3xl font-bold text-white">
+                <span id="titleget">Get In</span>
+                <span class="text-[#7B61FF]" id="titletouch"> Touch</span>
+            </h1>
+            <p class="mt-4 text-2xl text-gray-300" id="prgraphget">Ready to start your project? Contact us today for a free consultation.</p>
+            <!--parts-->
+
+            <!--Forms
+           
+            <div>
+
+                <input type="text" placeholder="Your Name" class="bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] w-full rounded-sm h-12  text-gray-300 font-bold mt-8 focus:scale-105 focus:border-2 focus:border-[#FFC857] transition duration-300 " id="name">
+
+                <input type="email" placeholder="Email Address" class="bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] w-full rounded-sm h-12  text-gray-300 font-bold mt-8 focus:scale-105 focus:border-2 focus:border-[#FFC857] transition duration-300" id="inputemail">
+                <select class="w-full bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] text-gray-300 p-3 rounded-md mb-4 font-bold mt-8 focus:scale-105 focus:border-2 focus:border-[#FFC857] transition duration-300">
+                        <option id="select">Select a service</option>
+                        <option id="content">Content Management</option>
+                        <option id="mark">Marketing Campaign</option>
+                    </select>
+                <textarea placeholder="Project Details" class="w-full bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] text-gray-300 p-3 rounded-md mb-8 focus:scale-105 focus:border-2 focus:border-[#FFC857] transition duration-300" rows="4" id="textarea"></textarea>
+                <button type="submit" class="w-full bg-[#FFC857] text-[#1E1E2F] font-bold py-3 rounded-md hover:bg-yellow-400 transition" id="send">Send Message</button>
+            </div>-->
+            <!--Cantact-->
+            <div class="bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] rounded-xl text-start pl-8 w-[70%] ">
+                <h1 class="mt-6 text-3xl font-bold text-white " id="contactt">Contact Information</h1>
+                <!--Localisation-->
+                <div class="mt-8">
+                    <!--Svg-->
+                    <div class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-[#FFC857]" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                            </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-white " id="loc">Location</h1>
+                        <p class="mt-4 text-gray-300"></p>
+                    </div>
+                </div>
+
+                <!--Email-->
+                <div class="mt-8">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-[#FFC857]" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-white " id="email">Email</h1>
+                        <p class="mt-4 text-gray-300"></p>
+                    </div>
+                </div>
+                <!--WHatsapp-->
+                <div class="mt-8">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-[#FFC857]" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12.04 2.003c-5.523 0-10 4.478-10 10 0 1.768.467 3.426 1.283 4.878L2 22l5.27-1.33a9.967 9.967 0 004.77 1.206h.001c5.523 0 10-4.478 10-10s-4.477-9.873-9.999-9.873zm5.612 14.617c-.237.67-1.393 1.314-1.933 1.4-.52.082-1.153.117-1.866-.117a12.84 12.84 0 01-3.737-2.313 13.079 13.079 0 01-2.594-3.745c-.404-.755-.43-1.39-.372-1.772.064-.415.35-1.004.675-1.253.307-.233.681-.264.91-.264h.682c.236 0 .354.026.507.404.195.472.67 1.611.729 1.729.058.117.097.253.019.405-.077.153-.116.253-.228.389-.114.137-.237.306-.339.409-.114.114-.233.24-.1.472.13.228.577.951 1.23 1.54.85.76 1.565 1.007 1.793 1.12.229.114.36.1.492-.06.13-.156.572-.671.725-.903.154-.231.308-.194.523-.116.22.08 1.389.656 1.627.776.238.117.396.174.454.273.058.097.058.573-.179 1.244z" />
+                                </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-white " id="what">WhatsApp</h1>
+                        <p class="mt-4 text-gray-300"></p>
+                    </div>
+                </div>
+                <!---Messenger-->
+                <div class="mt-8">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-[#FFC857]" fill="currentColor" viewBox="0 0 512 512">
+                                            <path d="M256 0C114.837 0 0 114.836 0 256c0 56.535 18.458 108.846 49.734 151.018L32.001 512l107.871-28.608C179.9 499.882 217.122 512 256 512c141.164 0 256-114.836 256-256S397.164 0 256 0zm61.776 273.579l-56.367-60.079-89.872 60.079 56.367-60.079 89.872-60.079-56.367 60.079 56.367 60.079zm108.268-92.425L272.26 301.013c-8.805 6.049-20.53 5.157-28.199-2.171l-58.869-58.023-89.876 60.079 178.187-180.782c8.805-6.049 20.53-5.157 28.199 2.171l58.869 58.023 89.876-60.079z"/>
+                                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-white " id="message">
+                            Messenger</h1>
+                        <p class="mt-4 text-gray-300"></p>
+                    </div>
+                </div>
+                <div class="mt-14">
+                    <h1 class="font-bold text-white " id="follow">Follow Us</h1>
+                    <!--Links-->
+                    <div class="flex gap-2 mt-3">
+                        <a href="" target="_blank" class="flex items-center gap-3 hover:text-[#FFC857] transition">
+                            <svg class="w-5 h-5 text-[#FFC857] hover:text-yellow-400 hover:scale-105 transition" fill="currentColor" viewBox="0 0 448 512">
+                                                    <path d="M224,202.66A53.34,53.34,0,1,0,277.34,256,53.38,53.38,0,0,0,224,202.66Zm124.71-41a54,54,0,0,0-30.13-30.13C290.79,120,224,120,224,120s-66.79,0-94.58,11.58a54,54,0,0,0-30.13,30.13C88,149.21,88,192,88,192s0,66.79,11.58,94.58a54,54,0,0,0,30.13,30.13C157.21,336,224,336,224,336s66.79,0,94.58-11.58a54,54,0,0,0,30.13-30.13C360,258.79,360,192,360,192S360,149.21,348.71,161.66ZM224,306a74,74,0,1,1,74-74A74,74,0,0,1,224,306Zm76-134a17.32,17.32,0,1,1,17.32-17.32A17.32,17.32,0,0,1,300,172Z"/>
+                                                    <path d="M398.8,80.08A112.08,112.08,0,0,0,368,49.2C334.78,16,286.4,0,224,0S113.22,16,80,49.2A112.08,112.08,0,0,0,49.2,80C16,113.22,0,161.6,0,224s16,110.78,49.2,144A112.08,112.08,0,0,0,80,398.8C113.22,432,161.6,448,224,448s110.78-16,144-49.2a112.08,112.08,0,0,0,30.8-30.8C432,334.78,448,286.4,448,224S432,113.22,398.8,80.08ZM400,224c0,59.64-5.34,104.91-31,130.59S283.64,400,224,400s-104.91-5.34-130.59-31S48,283.64,48,224,53.34,119.09,79,93.41,164.36,48,224,48s104.91,5.34,130.59,31S400,164.36,400,224Z"/>
+                                                </svg>
+                        </a>
+
+
+                        </a>
+                        <a href="https://www.linkedin.com/in/your-profile" target="_blank" class="flex items-center gap-3 hover:text-[#FFC857] transition">
+                            <svg class="w-5 h-5 text-[#FFC857] hover:text-yellow-400 hover:scale-105 transition" fill="currentColor" viewBox="0 0 448 512">
+                                                    <path d="M100.28 448H7.4V148.9h92.88zm-46.44-340C24.16 108 0 83.82 0 53.64 0 24.17 24.16 0 53.84 0s53.64 24.17 53.64 53.64c0 30.18-24.16 54.36-53.64 54.36zM447.9 448h-92.4V302.4c0-34.7-12.4-58.4-43.3-58.4-23.6 0-37.6 15.9-43.7 31.3-2.3 5.5-2.8 13.2-2.8 21v151.7h-92.4s1.2-246.4 0-271.8h92.4v38.5c-.2.3-.5.7-.7 1h.7v-1c12.3-19 34.4-46.2 83.7-46.2 61.1 0 106.9 39.9 106.9 125.5V448z"/>
+                                                </svg>
+
+                        </a>
+                        <a href="https://www.facebook.com/your-profile" target="_blank" class="flex items-center gap-3 hover:text-[#FFC857] transition">
+                            <svg class="w-5 h-5 text-[#FFC857]  hover:text-yellow-400 hover:scale-105 transition" fill="currentColor" viewBox="0 0 320 512">
+                                                    <path d="M279.14 288l14.22-92.66h-88.91V127.41c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S293.3 0 267.5 0C198.19 0 150.91 47.13 150.91 133.09v62.25H72.89V288h78.02v224h96.56V288z"/>
+                                                </svg>
+
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+
+        <!--Footer-->
+        <footer class=" flex flex-col justify-center items-center text-center w-full bg-gradient-to-b from-[#2F2F4F] to-[#1E1E2F] md:flex md:flex-row md:justify-between p-4  ">
+            <h1 class="text-[#7B61FF] font-bold text-2xl mt-8 md:ml-8">Creovate</h1>
+            <div>
+                <p class="mt-8 text-gray-200 md:mr-16 ">© 2025 Creovate</p>
+                <p class="mt-2 text-gray-200 md:mr-16 " id="impact">Let's make your next impact.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="index.js">
+    </script>
+
+</body>
+
+</html>
